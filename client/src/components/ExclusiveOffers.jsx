@@ -46,12 +46,12 @@ const ExclusiveOffers = () => {
             </div>
 
             {/* View Offer Button */}
-            <button className="mt-4 flex items-center gap-1 text-white font-medium hover:underline relative z-10">
+            <button className="mt-4 flex items-center gap-2 text-white font-medium hover:underline group relative z-10">
               View Offer
               <img
                 src={assets.arrowIcon}
                 alt="arrow-icon"
-                className="w-4 h-4 inline-block ml-1 group-hover:translate-x-1 transition-all"
+                className="w-3 h-3 inline-block ml-1 group-hover:translate-x-1 transition-all invert brightness-0"
               />
             </button>
           </div>
